@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const validator = require('validator');
 const bcrypt = require('bcryptjs');
 const { toJSON, paginate } = require('./plugins');
-const { roles } = require('../config/roles');
+const { roles, accStatus } = require('../config/roles');
 
 const userSchema = mongoose.Schema(
   {
@@ -43,6 +43,27 @@ const userSchema = mongoose.Schema(
     isEmailVerified: {
       type: Boolean,
       default: true,
+    },
+    accountStatus: {
+      type: String,
+      enum: accStatus,
+      default: 'pending',
+      required: true,
+    },
+    address: {
+      type: String,
+      required: true,
+    },
+    mobile: {
+      type: String,
+      required: true,
+    },
+    IdProof: {
+      type: String,
+      required: true,
+    },
+    hospitalId: {
+      type: String,
     },
   },
   {

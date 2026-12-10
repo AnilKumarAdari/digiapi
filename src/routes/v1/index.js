@@ -3,6 +3,8 @@ const authRoute = require('./auth.route');
 const userRoute = require('./user.route');
 const cardRoute = require('./card.route');
 const docsRoute = require('./docs.route');
+const hospitalRoute = require('./hospital.route');
+const appointmentsRoute = require('./appointment.route');
 const config = require('../../config/config');
 
 const router = express.Router();
@@ -19,6 +21,14 @@ const defaultRoutes = [
   {
     path: '/cards',
     route: cardRoute,
+  },
+  {
+    path: '/hospitals',
+    route: hospitalRoute,
+  },
+  {
+    path: '/appointments',
+    route: appointmentsRoute,
   },
 ];
 

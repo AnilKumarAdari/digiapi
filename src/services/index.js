@@ -3,3 +3,5 @@ module.exports.emailService = require('./email.service');
 module.exports.tokenService = require('./token.service');
 module.exports.userService = require('./user.service');
 module.exports.cardService = require('./card.service');
+module.exports.hospitalService = require('./hospital.service');
+module.exports.appointmentService = require('./appointment.service');

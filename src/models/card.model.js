@@ -12,6 +12,12 @@ const cardSchema = mongoose.Schema(
       type: String,
       required: true,
     },
+    validatedDate: {
+      type: Date,
+    },
+    subscriptionAmount: {
+      type: Number,
+    },
   },
   {
     timestamps: true,
